@@ -1,0 +1,8 @@
+osmium==4.4.0
+numpy==2.4.6
+pyproj==3.7.2
+shapely==2.2.0
+mercantile==1.2.1
+mapbox-vector-tile==2.3.0
+pmtiles==3.8.2
+protobuf==7.37.1

@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-22",
+  "version": "2026-12-22 00:15:25",
+  "serviceDates": [
+    "20261222",
+    "20270121"
+  ],
+  "stops": 6989,
+  "zones": {
+    "1": 4896,
+    "1+2": 96,
+    "2": 1997
+  },
+  "routes": 324,
+  "modes": {
+    "tram": 28,
+    "bus": 289,
+    "metro": 2,
+    "rail": 5
+  },
+  "stopBounds": [
+    20.586367,
+    51.921869,
+    21.463783,
+    52.493519
+  ],
+  "attributions": [
+    {
+      "text": "Data provided by: Zarząd Transportu Miejskiego w Warszawie",
+      "url": "https://ztm.waw.pl"
+    },
+    {
+      "text": "GTFS provided by: Mikołaj Kuranowski",
+      "url": "https://mkuran.pl/gtfs/"
+    },
+    {
+      "text": "Bus shapes based on data from: © OpenStreetMap contributors (under ODbL license)",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "source": "https://mkuran.pl/gtfs/warsaw.zip",
+  "terms": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/",
+  "license": "ZTM Warszawa, bus geometry ODbL 1.0 (© OpenStreetMap contributors)",
+  "odbl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "gtfsSha256": "94aa11bf4905eab44e943962c13724fa79dfa7f7c5d21ef8fe0095c756af509d",
+  "officialMap": "https://www.wtp.waw.pl/mapy-schematy/granice-stref-biletowych/",
+  "zoneBounds": [
+    20.469129,
+    51.834385,
+    21.483099,
+    52.518755
+  ],
+  "municipalities": [
+    {
+      "name": "Chynów",
+      "teryt": "1406032",
+      "point": [
+        21.078514,
+        51.887495
+      ],
+      "stops": {
+        "2": 1
+      }
+    },
+    {
+      "name": "Czosnów",
+      "teryt": "1414022",
+      "point": [
+        20.709896,
+        52.370519
+      ],
+      "stops": {
+        "2": 87,
+        "1": 2
+      }
+    },
+    {
+      "name": "Góra Kalwaria",
+      "teryt": "1418013",
+      "point": [
+        21.181619,
+        51.970864
+      ],
+      "stops": {
+        "2": 98
+      }
+    },
+    {
+      "name": "Halinów",
+      "teryt": "1412073",
+      "point": [
+        21.353452,
+        52.221166
+      ],
+      "stops": {
+        "2": 14
+      }
+    },
+    {
+      "name": "Izabelin",
+      "teryt": "1432022",
+      "point": [
+        20.780917,
+        52.315833
+      ],
+      "stops": {
+        "1": 37
+      }
+    },
+    {
+      "name": "Jabłonna",
+      "teryt": "1408022",
+      "point": [
+        20.847639,
+        52.394393
+      ],
+      "stops": {
+        "2": 66
+      }
+    },
+    {
+      "name": "Józefów",
+      "teryt": "1417011",
+      "point": [
+        21.214832,
+        52.128837
+      ],
+      "stops": {
+        "2": 26,
+        "1+2": 2
+      }
+    },
+    {
+      "name": "Karczew",
+      "teryt": "1417043",
+      "point": [
+        21.270012,
+        52.034686
+      ],
+      "stops": {
+        "2": 4
+      }
+    },
+    {
+      "name": "Kobyłka",
+      "teryt": "1434011",
+      "point": [
+        21.191054,
+        52.339916
+      ],
+      "stops": {
+        "2": 66
+      }
+    },
+    {
+      "name": "Konstancin-Jeziorna",
+      "teryt": "1418023",
+      "point": [
+        21.142792,
+        52.089206
+      ],
+      "stops": {
+        "1": 201,
+        "1+2": 15,
+        "2": 4
+      }
+    },
+    {
+      "name": "Legionowo",
+      "teryt": "1408011",
+      "point": [
+        20.933626,
+        52.404864
+      ],
+      "stops": {
+        "2": 92
+      }
+    },
+    {
+      "name": "Leszno",
+      "teryt": "1432042",
+      "point": [
+        20.616834,
+        52.279105
+      ],
+      "stops": {
+        "2": 18
+      }
+    },
+    {
+      "name": "Lesznowola",
+      "teryt": "1418032",
+      "point": [
+        20.912924,
+        52.07075
+      ],
+      "stops": {
+        "1": 1,
+        "1+2": 7,
+        "2": 141
+      }
+    },
+    {
+      "name": "Marki",
+      "teryt": "1434021",
+      "point": [
+        21.120707,
+        52.3368
+      ],
+      "stops": {
+        "1": 64,
+        "1+2": 6
+      }
+    },
+    {
+      "name": "Michałowice",
+      "teryt": "1421042",
+      "point": [
+        20.849375,
+        52.150792
+      ],
+      "stops": {
+        "2": 6,
+        "1": 7
+      }
+    },
+    {
+      "name": "Nadarzyn",
+      "teryt": "1421052",
+      "point": [
+        20.774899,
+        52.065113
+      ],
+      "stops": {
+        "2": 57
+      }
+    },
+    {
+      "name": "Nieporęt",
+      "teryt": "1408032",
+      "point": [
+        21.038342,
+        52.408515
+      ],
+      "stops": {
+        "2": 117,
+        "1+2": 2
+      }
+    },
+    {
+      "name": "Nowy Dwór Mazowiecki",
+      "teryt": "1414011",
+      "point": [
+        20.706197,
+        52.43421
+      ],
+      "stops": {
+        "2": 23
+      }
+    },
+    {
+      "name": "Otwock",
+      "teryt": "1417021",
+      "point": [
+        21.293887,
+        52.115913
+      ],
+      "stops": {
+        "2": 30
+      }
+    },
+    {
+      "name": "Ożarów Mazowiecki",
+      "teryt": "1432063",
+      "point": [
+        20.774602,
+        52.214223
+      ],
+      "stops": {
+        "1+2": 3,
+        "2": 85,
+        "1": 1
+      }
+    },
+    {
+      "name": "Piaseczno",
+      "teryt": "1418043",
+      "point": [
+        20.994612,
+        52.049126
+      ],
+      "stops": {
+        "1+2": 3,
+        "2": 319
+      }
+    },
+    {
+      "name": "Piastów",
+      "teryt": "1421011",
+      "point": [
+        20.847784,
+        52.185433
+      ],
+      "stops": {
+        "2": 16
+      }
+    },
+    {
+      "name": "Prażmów",
+      "teryt": "1418052",
+      "point": [
+        21.009916,
+        51.964162
+      ],
+      "stops": {
+        "2": 96
+      }
+    },
+    {
+      "name": "Pruszków",
+      "teryt": "1421021",
+      "point": [
+        20.803634,
+        52.172296
+      ],
+      "stops": {
+        "2": 13
+      }
+    },
+    {
+      "name": "Radzymin",
+      "teryt": "1434093",
+      "point": [
+        21.177407,
+        52.433484
+      ],
+      "stops": {
+        "2": 101,
+        "1+2": 2
+      }
+    },
+    {
+      "name": "Raszyn",
+      "teryt": "1421062",
+      "point": [
+        20.927414,
+        52.128804
+      ],
+      "stops": {
+        "2": 69
+      }
+    },
+    {
+      "name": "Stare Babice",
+      "teryt": "1432072",
+      "point": [
+        20.799925,
+        52.267792
+      ],
+      "stops": {
+        "1": 11,
+        "1+2": 5,
+        "2": 102
+      }
+    },
+    {
+      "name": "Sulejówek",
+      "teryt": "1412151",
+      "point": [
+        21.28177,
+        52.244653
+      ],
+      "stops": {
+        "1": 12,
+        "1+2": 2,
+        "2": 7
+      }
+    },
+    {
+      "name": "Warszawa",
+      "teryt": "1465011",
+      "point": [
+        21.070822,
+        52.232927
+      ],
+      "stops": {
+        "1": 4432,
+        "1+2": 38
+      }
+    },
+    {
+      "name": "Wieliszew",
+      "teryt": "1408052",
+      "point": [
+        20.883458,
+        52.451234
+      ],
+      "stops": {
+        "2": 83
+      }
+    },
+    {
+      "name": "Wiązowna",
+      "teryt": "1417082",
+      "point": [
+        21.32133,
+        52.165531
+      ],
+      "stops": {
+        "1": 12,
+        "2": 70,
+        "1+2": 2
+      }
+    },
+    {
+      "name": "Wołomin",
+      "teryt": "1434123",
+      "point": [
+        21.27189,
+        52.349087
+      ],
+      "stops": {
+        "2": 120
+      }
+    },
+    {
+      "name": "Zielonka",
+      "teryt": "1434041",
+      "point": [
+        21.265916,
+        52.289837
+      ],
+      "stops": {
+        "2": 66,
+        "1": 1
+      }
+    },
+    {
+      "name": "Ząbki",
+      "teryt": "1434031",
+      "point": [
+        21.114599,
+        52.292235
+      ],
+      "stops": {
+        "1": 45,
+        "1+2": 3
+      }
+    },
+    {
+      "name": "Łomianki",
+      "teryt": "1432053",
+      "point": [
+        20.871214,
+        52.34644
+      ],
+      "stops": {
+        "1": 70,
+        "1+2": 6
+      }
+    }
+  ],
+  "zoneMethod": "GTFS identifies the fare zone for each stop. The displayed polygons approximate the municipalities served. In mixed municipalities the closest unambiguous stop determines the shaded area. Use WTP for official validity rules.",
+  "prg": {
+    "date": "2026-12-22",
+    "source": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/PRG/WFS/AdministrativeBoundaries?service=WFS&request=GetFeature&version=2.0.0&typenames=ms:A03_Granice_gmin&BBOX=449325,605159,518956,671944,urn:ogc:def:crs:EPSG::2180&srsName=urn:ogc:def:crs:EPSG::2180",
+    "agency": "GUGiK · Państwowy Rejestr Granic (PRG)",
+    "url": "https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/",
+    "sha256": "900f9916b6ccc2f8ef63e9717f3ebb44a4ee07756172df698281c2dc3a3f521f"
+  }
+}

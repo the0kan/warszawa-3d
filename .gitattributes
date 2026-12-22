@@ -1,0 +1,10 @@
+* text=auto
+*.command text eol=lf
+*.sh text eol=lf
+*.pmtiles binary
+*.gz binary
+*.jpg binary
+*.webp binary
+public/data/** -text linguist-vendored
+src/towersGrid.js linguist-generated
+src/towersParts.js linguist-generated

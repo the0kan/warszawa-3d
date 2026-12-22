@@ -42,6 +42,10 @@ For rendering changes, compare these views in both languages.
 
 Run `node scripts/streets/traffic-test.mjs` to exercise the wider traffic view. See the [street tests](../scripts/streets/README.md#verification) for the assertions and simulation duration.
 
+## GitHub Pages
+
+[Open the atlas](https://the0kan.github.io/warszawa-3d/). On pushes to `main`, [Atlas checks](../.github/workflows/ci.yml) uploads the tested `dist` directory and publishes it to GitHub Pages. Pull requests run the checks without publishing. To redeploy the current revision, run the workflow manually on `main`.
+
 ## Serving a production build
 
 ```sh
